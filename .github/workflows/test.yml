@@ -1,0 +1,11 @@
+name: Simple CI Test
+
+on: push
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Print Message
+      run: echo "CI/CD Pipeline is Working"
